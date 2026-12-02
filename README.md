@@ -1,4 +1,3 @@
-# Fluxi Design
-Welcome to Fluxi Design - Creative Event Designs
-
-![Fluxi Design](IMG-20261202-WA1598.jpg)
+## About Fluxi Design
+Fluxi Design creates beautiful event designs for birthdays, weddings and celebrations.
+Created by wendygoodnews6-spec
